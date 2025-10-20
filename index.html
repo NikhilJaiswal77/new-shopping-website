@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>General Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>General Store</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <form id="search-form" action="#" method="GET">
+      <input 
+        type="search" 
+        id="search-box" 
+        name="search" 
+        placeholder="Search products..." 
+        aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <h2>Our Products</h2>
+
+    <div class="category-scroll">
+      <button onclick="filterProducts('all')">All</button>
+      <button onclick="filterProducts('Groceries')">🛒 Grocery Categories</button>
+      <button onclick="filterProducts('Fashion')">🧼 Home Essentials</button>
+      <button onclick="filterProducts('Stationery')">🧴 Beauty & Wellness</button>
+      <button onclick="filterProducts('Personal Care')">👶 Baby Care</button>
+      <button onclick="filterProducts('Bags')">🧹 Cleaning Supplies</button>
+      <button onclick="filterProducts('Accessories')">🧃 Dairy & Packaged Food</button>
+      <button onclick="filterProducts('Home Decor')">🍅 Fresh Section</button>
+      <button onclick="filterProducts('Electronics')">🔧 Other Useful Categories</button>
+      
+      
+    </div>
+
+    <div id="products" class="product-list"></div>
+
+    <h2>Your Shopping Cart</h2>
+    <div id="cart-items"></div>
+    <div class="total" id="cart-total"></div>
+  </main>
+
+  <div id="toast-container" style="position: fixed; top: 10px; right: 10px; z-index: 1000;"></div>
+
+  <!-- Floating Cart Icon -->
+  <a href="cart.html" id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
